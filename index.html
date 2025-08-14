@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #802065ab);
+      color: #fff;
+      line-height: 1.6;
+       width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: rgba(110, 33, 88, 0.733);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    
+
+    header h1 {
+      font-size: 2rem;
+      color: white;
+      text-shadow: 0 0 10px black;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: black;
+      text-shadow: 0 0 10px white;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: white;
+      text-shadow: 0 0 10px rgba(224, 96, 186, 0.877);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 20px auto;
+      color: #ccc;
+    }
+
+    .hero img {
+      max-width: 250px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      margin-top: 30px;
+      border-radius: 50%;
+      box-shadow: 0 0 20px #44163bce;
+    }
+
+    .hero img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 35px white;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: white;
+      text-shadow: 0 0 10px rgba(224, 96, 181, 0.877);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: rgba(116, 37, 82, 0.05);
+      padding: 30px;
+      border-radius: 10px;
+      border: 1px solid #44163bce;
+      box-shadow: 0 0 15px #441639ce;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px white;
+    }
+
+    .education-image {
+      width: 50%;
+      max-width: 150px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #44163ace;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(110, 33, 96, 0.733);
+      margin-top: 40px;
+    }
+
+    footer p {
+      color: #000;
+    }
+
+    /* ---------- Responsive Media Queries ---------- */
+    @media (max-width: 768px) {
+      header {
+        padding: 20px 30px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        padding-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .hero img {
+        max-width: 180px;
+      }
+
+      h3 {
+        font-size: 1.5rem;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      section {
+        padding: 40px 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav ul li a {
+        font-size: 0.9rem;
+      }
+
+      .hero h2 {
+        font-size: 1.6rem;
+      }
+
+      .hero p {
+        font-size: 0.95rem;
+      }
+
+      footer p {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shailja Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I'm Shailja</h2>
+    <p>Creative Web Developer passionate about building engaging, user-friendly websites.</p>
+    <img src="shailja3.jpg" alt="Shailja Photo">
+  </section>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>Complete Diploma in Computer Science and pursuing BSC degree. Always eager to build innovative digital solutions and learn modern technologies.</p>
+  </section>
+
+  <section id="experience">
+    <h3>Experience</h3>
+    <div class="grid">
+      <div class="card">
+        <strong>Intern - Prodigy Inoftech</strong>
+        <p>1 june 2024 - 30 june 2024<br>Worked on basic web development tasks </p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h3>Education</h3>
+    <div class="grid">
+      <div class="card">
+        <strong>10th Grade - CBSE</strong>
+        <p>66.33% - Year: 2019-2020</p>
+      </div>
+      <div class="card">
+        <strong>12th Grade - CBSE</strong>
+        <p>67.33% - Year: 2021-2022</p>
+      </div>
+      <div class="card">
+        <strong>Diploma in CS - DSEU</strong>
+        <p>Kasturba DSEU Pitampura, Final Year (2022-2025)</p>
+      </div>
+      <div class="card">
+        <strong>BSC - SIDDHARTH University</strong>
+        <p>Siddharth University U.P (2021-2024)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>Skills</h3>
+    <div class="grid">
+      <div class="card">HTML / CSS / JavaScript</div>
+      <div class="card">Python</div>
+      <div class="card">Java</div>
+      <div class="card">C++</div>
+      <div class="card">C</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="grid">
+      <div class="card">Weather App (Frontend)</div>
+      <div class="card">Tic-Tic-Toe (Web Application)</div>
+      <div class="card">Student Management System (C++)</div>
+      <div class="card">Stopwatch web application (Frontend)</div>
+      <div class="card">Netflix Clone (Frontend)</div>
+      <div class="card">Portfolio (Frontend)</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>Connect with me:</p>
+    <p>
+      <a href="https://www.linkedin.com/in/shailja-goswami-50b790280" target="_blank" style="color:white; text-shadow: 0 0 5px #000;">LinkedIn</a> |
+      <a href="https://github.com/Shailja125" target="_blank" style="color:white; text-shadow: 0 0 5px #000;">GitHub</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 shailja Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
